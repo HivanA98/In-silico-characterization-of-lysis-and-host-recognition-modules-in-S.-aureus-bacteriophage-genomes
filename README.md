@@ -375,8 +375,11 @@ archive for completeness but produces no manuscript output.
 
 ## 7. Licence and citation
 
-Code released under the GNU General Public License v3.0 (see `LICENSE`). Genome records
-are reproduced from NCBI GenBank and remain subject to their original terms.
+This archive is dedicated to the public domain under CC0 1.0 Universal (see `LICENSE`):
+no rights reserved, no permission needed, no condition attached -- for the code as well as
+the tables and derived data. Genome records are reproduced from NCBI GenBank and remain
+subject to their original terms, which CC0 here cannot and does not alter. GPL-3.0-or-later
+applies to PHORGELA 1.0 and later releases of the engine, not to this archive.
 
 Please cite the manuscript, and this archive by its Zenodo DOI.
 
